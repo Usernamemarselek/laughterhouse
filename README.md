@@ -1,2 +1,0 @@
-# laughterhouse
-shitpost
